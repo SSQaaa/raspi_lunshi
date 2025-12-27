@@ -1,0 +1,15 @@
+4.5.3-51-gfd2b5411e (OpenVINO/2021.4)
+51
+releases/openvino/2021.4
+fd2b5411e4d73739d85d53d0c2e9bf32251c50e3
+
+General configuration for OpenCV 4.5.3-openvino =====================================
+  Version control:               fd2b5411e4d73739d85d53d0c2e9bf32251c50e3
+
+  Platform:
+    Timestamp:                   2021-06-22T10:34:38Z
+    Host:                        Linux 5.3.0-46-generic x86_64
+    Target:                      Linux 1 armv7l
+    CMake:                       3.14.5
+    CMake generator:             Ninja
+    CMake build tool:            /opt/miniconda/envs/build/bin/ninja

@@ -1,0 +1,8 @@
+path: ../datasets/newwheel
+train: images/train
+val: images/val
+test:  images/test
+
+# Classes
+nc: 1  # number of classes
+names: ['wheel']  # class names
